@@ -1,0 +1,219 @@
+@font-face {
+  font-family: 'Goldman-Regular';
+  src: url('/Goldman-Regular.ttf');
+}
+
+:root {
+  --transparent-overlay-dark: rgba(0, 0, 0, 0.5);
+  --transparent-overlay-medium: rgba(0, 0, 0, 0.4);
+  --transparent-overlay-light: rgba(0, 0, 0, 0.2);
+  --container-margin: 20rem;
+  --custom-border-radius: 4px;
+}
+
+html {
+  height: 100%;
+}
+
+body {
+  background-image: url("/background.png");
+  background-repeat: no-repeat;
+  background-size: cover;
+  font-family: 'Goldman-Regular', Fallback, sans-serif;
+  font-weight: 100;
+  padding: 0px;
+  margin: 0px;
+  height: 100%;
+}
+
+.nav-bar {
+  background-color: var(--transparent-overlay-dark);
+  overflow: hidden;
+  box-shadow: 0px 3px 4px 0 rgba(0,0,0,0.4);
+  display: flex;
+  align-items: center; 
+  justify-content: space-between;
+}
+
+.nav-title {
+  display: flex; 
+  align-items: center; 
+  justify-content: space-between; 
+}
+
+.nav-spacer {
+  flex-grow: 1;
+}
+
+.button {
+  font-family: 'Goldman-Regular', Fallback, sans-serif;
+  font-size: 1.2rem;
+  background-color: var(--transparent-overlay-dark); 
+  color: white;
+  border: 0px;
+  padding-left: 1rem;
+  padding-right: 1rem;
+  padding-top: 0.5rem;
+  padding-bottom: 0.5rem;
+  border-radius: var(--custom-border-radius);
+}
+
+.nav-button { 
+  margin-right: 2rem;
+  font-size: 2vw;
+}
+
+.padding {
+  padding: 50px;
+  display: flex;
+}
+
+div.map-div {
+  background-color: rgb(0, 0, 0, 0.575);
+  width: 65%;
+  box-shadow: 0px 3px 4px 0 rgba(0,0,0,0.4);
+  border-radius: 2px;
+  position: relative;
+}
+
+img.map-img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  position: absolute;
+  top: 0px;
+  left: 0px;
+}
+
+img.map-free {
+  filter:hue-rotate(100deg);
+}
+
+.sensor-data-background {
+  background-color: rgb(0, 0, 0, 0.35);
+  width: 20%;
+  height: 40vw;
+  box-shadow: 0px 3px 4px 0 rgba(0,0,0,0.4);
+  flex: 1;
+  margin-left: 0.5vw;
+  border-radius: var(--custom-border-radius);
+  overflow-y: scroll;
+}
+
+.sensor-data-background::-webkit-scrollbar {
+  width: 10px;
+}
+
+.sensor-data-background::-webkit-scrollbar-track {
+  background: rgba(255, 255, 255, 0.1); 
+  border-radius: var(--custom-border-radius);
+}
+
+.sensor-data-background::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.3); 
+  border-radius: var(--custom-border-radius);
+}
+
+.sensor-data-background::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.4); 
+}
+
+h2 {
+  font-size: 2vw;
+  text-align: center;
+  color: white;
+}
+
+h1 {
+  font-size: 3vw;
+  color: white;
+  margin-left: 2vw;
+}
+
+.container-template {
+  background-color: var(--transparent-overlay-light);
+  padding-left: var(--container-margin);
+  padding-right: var(--container-margin);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); 
+  border-radius: var(--custom-border-radius);
+  display: flex;
+  flex-direction: column;
+  margin: auto; 
+  color: white;
+}
+
+.container-template > h1 {
+  background-color: var(--transparent-overlay-dark);
+  color: white;
+  text-align: center;
+  margin-top: 0rem;
+  margin-left: calc(-1 * var(--container-margin));
+  margin-right: calc(-1 * var(--container-margin));
+  margin-bottom: 4rem; 
+  padding: 10px;
+  border-radius: var(--custom-border-radius) var(--custom-border-radius) 0 0; 
+  box-shadow: 0px 3px 4px 0 rgba(0,0,0,0.4);
+}
+
+.container-template-title {
+  font-size: 2vw; 
+  }
+
+.sensor-data-block-container {
+  width: 100%;
+}
+
+.sensor-data-block {
+  background-color: rgba(0, 0, 0, 0.35);  
+  padding: 5px;
+  padding-left: 20px;
+  padding-right: 20px;
+  color: white;
+  text-align: left;
+  margin: 5px;
+  display: flex;
+  justify-content: space-between;
+  margin-right: 5px;
+  border-radius: var(--custom-border-radius);
+  align-items: center;
+}
+
+.sensor-data-content {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  margin-left: 15px;
+}
+
+.sensor-data-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 10px 0;
+  font-size: 13px;
+}
+
+.sensor-data-item p {
+  margin: 0;
+}
+
+hr.gradient {
+  height: 3px;
+  width: 100%;
+  border: none;
+  border-radius: var(--custom-border-radius);
+  background: #ffffffa5;
+}
+
+input {
+  font-family: 'Goldman-Regular', Fallback, sans-serif;
+  background-color: var(--transparent-overlay-medium);
+  color: white;
+  text-align: center;
+  font-size: 1vw;
+  padding: 1vw;
+  margin: 0px 0px 2rem 0px; 
+  border: transparent; 
+  border-radius: var(--custom-border-radius);
+  outline: none; 
+}

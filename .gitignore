@@ -1,0 +1,13 @@
+.vscode/c_cpp_properties.json
+.vscode/settings.json
+server/cert.pem
+server/key.pem
+server/server
+server/target/
+server/Cargo.lock
+server/src/hva.crt
+server/src/ssl.crt
+
+# Dependencies and OS files
+node_modules/
+.DS_Store

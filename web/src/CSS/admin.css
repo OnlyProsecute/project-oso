@@ -1,0 +1,50 @@
+.admin-extra {
+    margin: 2rem;
+    width: 90%;
+}
+
+.admin-container {
+    display: flex; 
+    justify-content: space-between; 
+    overflow-y: auto;
+}
+
+.admin-settings {
+    margin-top: 2rem;
+    padding-left: 5%;
+    padding-right: 5%;
+    margin-bottom: 2rem;
+}
+
+.admin-settings > h1 {
+    margin-left: -7.5%;
+    margin-right: -7.5%;
+    margin-bottom: 2rem;
+}
+
+.settings-container {
+    width: 30%;
+    display: flex;
+    flex-direction: column;
+}
+
+.admin-button {
+    border: none;
+    padding: 10px 20px;
+    margin-bottom: 2rem;
+}
+
+.button {
+    background: rgba(0, 0, 0, 0.5); /* This will give the button a glassy feel */
+    color: white;
+    transition: all 0.3s ease; /* This will animate the changes */
+    cursor: pointer;
+}
+
+.button:hover {
+    background: rgba(0, 0, 0, 0.3); /* This will make the button a bit more visible when hovering */
+}
+
+.button:active {
+    transform: scale(0.95); /* This will make the button slightly smaller when clicked */
+}
